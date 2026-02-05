@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小問集合① 全問解説・正答</title>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        body {
+            font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 40px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 10px 15px;
+            border-radius: 5px;
+            margin-top: 40px;
+            font-size: 1.2rem;
+        }
+        .problem-set {
+            margin-bottom: 20px;
+        }
+        .problem-item {
+            border-bottom: 1px solid #eee;
+            padding: 20px 0;
+        }
+        .problem-item:last-child {
+            border-bottom: none;
+        }
+        .q-header {
+            font-weight: bold;
+            color: #555;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: baseline;
+        }
+        .q-num {
+            background-color: #e7f1ff;
+            color: #0056b3;
+            padding: 2px 8px;
+            border-radius: 4px;
+            margin-right: 10px;
+            font-size: 0.9em;
+        }
+        .answer-box {
+            background-color: #f0fff4;
+            border: 1px solid #c3e6cb;
+            padding: 10px 15px;
+            border-radius: 5px;
+            margin: 10px 0;
+            font-weight: bold;
+            color: #155724;
+        }
+        .explanation {
+            font-size: 0.95rem;
+            color: #666;
+            background-color: #fffcf5;
+            padding: 15px;
+            border-left: 4px solid #ffc107;
+            margin-top: 10px;
+        }
+        .explanation p {
+            margin: 5px 0;
+        }
+        @media (max-width: 600px) {
+            .container {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>小問集合① 解説・正答</h1>
+
+    <div class="problem-set">
+        <h2>ステップ 1：正負の数の計算</h2>
+        
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(1)</span> \(-13 + 6\)</div>
+            <div class="answer-box">答え： \(-7\)</div>
+            <div class="explanation">
+                異符号の足し算です。絶対値の大きい方の符号（マイナス）をつけ、絶対値の差を計算します。<br>
+                \(-(13 - 6) = -7\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(2)</span> \(2 - 5 + 7\)</div>
+            <div class="answer-box">答え： \(4\)</div>
+            <div class="explanation">
+                前から順番に計算します。<br>
+                \(2 - 5 = -3\)<br>
+                \(-3 + 7 = 4\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(3)</span> \(6 + (-19)\)</div>
+            <div class="answer-box">答え： \(-13\)</div>
+            <div class="explanation">
+                プラスとマイナスの足し算です。<br>
+                \(6 - 19 = -13\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(4)</span> \((-7) - (-4) + 11\)</div>
+            <div class="answer-box">答え： \(8\)</div>
+            <div class="explanation">
+                マイナスを引くことは、プラスを足すことと同じです。<br>
+                \(-7 + 4 + 11\)<br>
+                \(= -3 + 11\)<br>
+                \(= 8\)
+            </div>
+        </div>
+    </div>
+
+    <div class="problem-set">
+        <h2>ステップ 2：数の性質</h2>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(1)</span> \(-4\) の絶対値を答えなさい。</div>
+            <div class="answer-box">答え： \(4\)</div>
+            <div class="explanation">
+                絶対値とは、数直線上で原点（0）からの距離のことです。符号（＋、ー）を取り除いた数になります。
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(2)</span> 絶対値が3以下の整数はいくつあるか。</div>
+            <div class="answer-box">答え： \(7\) 個</div>
+            <div class="explanation">
+                絶対値が3以下の整数は、\(-3, -2, -1, 0, 1, 2, 3\) の7つです。
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(3)</span> \(0, 1.2, -2, 13\) のうち自然数はどれか。</div>
+            <div class="answer-box">答え： \(13\)</div>
+            <div class="explanation">
+                自然数は「正の整数」のことです（通常、中学数学では0を含みません）。<br>
+                0は整数ですが自然数ではありません。1.2は小数、-2は負の数です。
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(4)</span> \(-1.3\) より大きく \(2.7\) より小さい整数をすべて書きなさい。</div>
+            <div class="answer-box">答え： \(-1, 0, 1, 2\)</div>
+            <div class="explanation">
+                数直線で考えると、\(-1.3\) の右隣にある整数は \(-1\)、\(2.7\) の左隣にある整数は \(2\) です。<br>
+                その間の整数は \(-1, 0, 1, 2\) となります。
+            </div>
+        </div>
+    </div>
+
+    <div class="problem-set">
+        <h2>ステップ 3：分数・小数の計算</h2>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(1)</span> \(\frac{1}{2} + \frac{2}{3}\)</div>
+            <div class="answer-box">答え： \(\frac{7}{6}\)</div>
+            <div class="explanation">
+                通分して計算します（分母を6に合わせる）。<br>
+                \(\frac{3}{6} + \frac{4}{6} = \frac{7}{6}\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(2)</span> \(-\frac{1}{2} - (-\frac{3}{8})\)</div>
+            <div class="answer-box">答え： \(-\frac{1}{8}\)</div>
+            <div class="explanation">
+                通分し（分母を8に合わせる）、引き算を足し算に直します。<br>
+                \(-\frac{4}{8} + \frac{3}{8} = -\frac{1}{8}\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(3)</span> \(-\frac{2}{3} \times \frac{3}{5}\)</div>
+            <div class="answer-box">答え： \(-\frac{2}{5}\)</div>
+            <div class="explanation">
+                3同士で約分ができます。<br>
+                \(-\frac{2 \times 1}{1 \times 5} = -\frac{2}{5}\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(4)</span> \(0.2 \times (-0.3)\)</div>
+            <div class="answer-box">答え： \(-0.06\)</div>
+            <div class="explanation">
+                \(2 \times (-3) = -6\) ですが、小数点が合計2桁分ずれるので、\(-0.06\) になります。
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(5)</span> \(\frac{5}{6} \div (-\frac{10}{3})\)</div>
+            <div class="answer-box">答え： \(-\frac{1}{4}\)</div>
+            <div class="explanation">
+                割り算は逆数のかけ算にします。<br>
+                \(\frac{5}{6} \times (-\frac{3}{10}) = -(\frac{5 \times 3}{6 \times 10}) = -(\frac{1 \times 1}{2 \times 2}) = -\frac{1}{4}\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(6)</span> \(\frac{4}{3} \div (-\frac{4}{3}) \div \frac{3}{5}\)</div>
+            <div class="answer-box">答え： \(-\frac{5}{3}\)</div>
+            <div class="explanation">
+                前から順に計算します。<br>
+                前半：\(\frac{4}{3} \div (-\frac{4}{3}) = -1\)<br>
+                後半：\(-1 \div \frac{3}{5} = -1 \times \frac{5}{3} = -\frac{5}{3}\)
+            </div>
+        </div>
+    </div>
+
+    <div class="problem-set">
+        <h2>ステップ 4：文字式の計算</h2>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(1)</span> \(4 + (-2) \times 3\)</div>
+            <div class="answer-box">答え： \(-2\)</div>
+            <div class="explanation">
+                かけ算を先に計算します。<br>
+                \(4 + (-6) = -2\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(2)</span> \(4x + 7x - 10x\)</div>
+            <div class="answer-box">答え： \(x\)</div>
+            <div class="explanation">
+                係数を計算します： \((4 + 7 - 10)x = 1x = x\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(3)</span> \(-(a^2 - 3a + 5) - (2a^2 + 2a - 8)\)</div>
+            <div class="answer-box">答え： \(-3a^2 + a + 3\)</div>
+            <div class="explanation">
+                カッコを外して符号を変えます。<br>
+                \(-a^2 + 3a - 5 - 2a^2 - 2a + 8\)<br>
+                同類項をまとめます：\((-1-2)a^2 + (3-2)a + (-5+8) = -3a^2 + a + 3\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(4)</span> \(xy \div x \times y\)</div>
+            <div class="answer-box">答え： \(y^2\)</div>
+            <div class="explanation">
+                乗除は左から順に行います。<br>
+                \(\frac{xy}{x} \times y = y \times y = y^2\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(5)</span> \(a^2 - 9a^2 \div 3\)</div>
+            <div class="answer-box">答え： \(-2a^2\)</div>
+            <div class="explanation">
+                割り算が先です。<br>
+                \(9a^2 \div 3 = 3a^2\)<br>
+                よって、\(a^2 - 3a^2 = -2a^2\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(6)</span> \(6x^2 \div 3x^2 \times 7x^2\)</div>
+            <div class="answer-box">答え： \(14x^2\)</div>
+            <div class="explanation">
+                前から順に計算します。<br>
+                \(6x^2 \div 3x^2 = 2\) （\(x^2\)も約分されて消えます）<br>
+                \(2 \times 7x^2 = 14x^2\)
+            </div>
+        </div>
+    </div>
+
+    <div class="problem-set">
+        <h2>ステップ 5：多項式の計算・展開</h2>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(1)</span> \((12x^2 + 9x) \div 3x\)</div>
+            <div class="answer-box">答え： \(4x + 3\)</div>
+            <div class="explanation">
+                それぞれの項を \(3x\) で割ります。<br>
+                \(\frac{12x^2}{3x} + \frac{9x}{3x} = 4x + 3\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(2)</span> \(\frac{x+y}{2} - \frac{x-y}{3}\)</div>
+            <div class="answer-box">答え： \(\frac{x + 5y}{6}\)</div>
+            <div class="explanation">
+                分母を6に通分します。<br>
+                \(\frac{3(x+y) - 2(x-y)}{6}\)<br>
+                \(= \frac{3x + 3y - 2x + 2y}{6}\)<br>
+                \(= \frac{x + 5y}{6}\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(3)</span> \((x+2)(x-3)\)</div>
+            <div class="answer-box">答え： \(x^2 - x - 6\)</div>
+            <div class="explanation">
+                乗法公式：\((x+a)(x+b) = x^2 + (a+b)x + ab\)<br>
+                \(x^2 + (2-3)x + (2 \times -3) = x^2 - x - 6\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(4)</span> \((2x - 3y)^2\)</div>
+            <div class="answer-box">答え： \(4x^2 - 12xy + 9y^2\)</div>
+            <div class="explanation">
+                乗法公式：\((a-b)^2 = a^2 - 2ab + b^2\)<br>
+                \((2x)^2 - 2(2x)(3y) + (3y)^2 = 4x^2 - 12xy + 9y^2\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(5)</span> \((x+5)(x-5)\)</div>
+            <div class="answer-box">答え： \(x^2 - 25\)</div>
+            <div class="explanation">
+                乗法公式：\((a+b)(a-b) = a^2 - b^2\)<br>
+                \(x^2 - 5^2 = x^2 - 25\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(6)</span> \((x + \frac{1}{2})(x + \frac{1}{3})\)</div>
+            <div class="answer-box">答え： \(x^2 + \frac{5}{6}x + \frac{1}{6}\)</div>
+            <div class="explanation">
+                定数項の足し算と掛け算を行います。<br>
+                足し算：\(\frac{1}{2} + \frac{1}{3} = \frac{3+2}{6} = \frac{5}{6}\)<br>
+                掛け算：\(\frac{1}{2} \times \frac{1}{3} = \frac{1}{6}\)
+            </div>
+        </div>
+    </div>
+
+    <div class="problem-set">
+        <h2>ステップ 6：平方根の計算</h2>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(1)</span> \(2\sqrt{3} + \sqrt{27}\)</div>
+            <div class="answer-box">答え： \(5\sqrt{3}\)</div>
+            <div class="explanation">
+                \(\sqrt{27} = \sqrt{9 \times 3} = 3\sqrt{3}\) なので、<br>
+                \(2\sqrt{3} + 3\sqrt{3} = 5\sqrt{3}\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(2)</span> \(2\sqrt{3} \times 3\sqrt{3}\)</div>
+            <div class="answer-box">答え： \(18\)</div>
+            <div class="explanation">
+                整数部分とルート部分をそれぞれ掛けます。<br>
+                \((2 \times 3) \times (\sqrt{3} \times \sqrt{3}) = 6 \times 3 = 18\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(3)</span> \(3\sqrt{2} \times 2\sqrt{6} \div 3\sqrt{3}\)</div>
+            <div class="answer-box">答え： \(4\)</div>
+            <div class="explanation">
+                分数にして約分するか、ルートの中身を計算します。<br>
+                \(\frac{3\sqrt{2} \times 2\sqrt{6}}{3\sqrt{3}} = \frac{6\sqrt{12}}{3\sqrt{3}}\)<br>
+                \(2\sqrt{4} = 2 \times 2 = 4\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(4)</span> \(\frac{1}{\sqrt{3}} + \frac{1}{\sqrt{6}}\)</div>
+            <div class="answer-box">答え： \(\frac{2\sqrt{3} + \sqrt{6}}{6}\)</div>
+            <div class="explanation">
+                有理化して通分します。<br>
+                \(\frac{1}{\sqrt{3}} = \frac{\sqrt{3}}{3} = \frac{2\sqrt{3}}{6}\)<br>
+                \(\frac{1}{\sqrt{6}} = \frac{\sqrt{6}}{6}\)<br>
+                合わせて \(\frac{2\sqrt{3} + \sqrt{6}}{6}\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(5)</span> \(\sqrt{\frac{3}{2}} - \sqrt{\frac{2}{3}}\)</div>
+            <div class="answer-box">答え： \(\frac{\sqrt{6}}{6}\)</div>
+            <div class="explanation">
+                それぞれ有理化します。<br>
+                \(\frac{\sqrt{3}}{\sqrt{2}} = \frac{\sqrt{6}}{2} = \frac{3\sqrt{6}}{6}\)<br>
+                \(\frac{\sqrt{2}}{\sqrt{3}} = \frac{\sqrt{6}}{3} = \frac{2\sqrt{6}}{6}\)<br>
+                引くと \(\frac{\sqrt{6}}{6}\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(6)</span> \(\frac{9}{\sqrt{3}} - \sqrt{27} \times 2\)</div>
+            <div class="answer-box">答え： \(-3\sqrt{3}\)</div>
+            <div class="explanation">
+                \(\frac{9}{\sqrt{3}} = \frac{9\sqrt{3}}{3} = 3\sqrt{3}\)<br>
+                \(\sqrt{27} \times 2 = 3\sqrt{3} \times 2 = 6\sqrt{3}\)<br>
+                \(3\sqrt{3} - 6\sqrt{3} = -3\sqrt{3}\)
+            </div>
+        </div>
+    </div>
+
+    <div class="problem-set">
+        <h2>ステップ 7：いろいろな計算・方程式</h2>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(1)</span> \((1 - \sqrt{2})^2\)</div>
+            <div class="answer-box">答え： \(3 - 2\sqrt{2}\)</div>
+            <div class="explanation">
+                展開公式 \((a-b)^2 = a^2 - 2ab + b^2\) を使います。<br>
+                \(1^2 - 2\sqrt{2} + (\sqrt{2})^2\)<br>
+                \(= 1 - 2\sqrt{2} + 2 = 3 - 2\sqrt{2}\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(2)</span> \((\sqrt{80} - \sqrt{20}) \div \sqrt{5}\)</div>
+            <div class="answer-box">答え： \(2\)</div>
+            <div class="explanation">
+                分配法則でそれぞれ割ります。<br>
+                \(\sqrt{80} \div \sqrt{5} - \sqrt{20} \div \sqrt{5}\)<br>
+                \(= \sqrt{16} - \sqrt{4}\)<br>
+                \(= 4 - 2 = 2\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(3)</span> \((\sqrt{3} - 5) \div \frac{1}{\sqrt{6}}\)</div>
+            <div class="answer-box">答え： \(3\sqrt{2} - 5\sqrt{6}\)</div>
+            <div class="explanation">
+                「\(\div\) 分数」は「\(\times\) 逆数」にします。\(\frac{1}{\sqrt{6}}\)の逆数は\(\sqrt{6}\)です。<br>
+                \((\sqrt{3} - 5) \times \sqrt{6}\)<br>
+                \(= \sqrt{18} - 5\sqrt{6}\)<br>
+                \(= 3\sqrt{2} - 5\sqrt{6}\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(4)</span> \(4(x-3) = 2x-2\) を解きなさい。</div>
+            <div class="answer-box">答え： \(x = 5\)</div>
+            <div class="explanation">
+                \(4x - 12 = 2x - 2\)<br>
+                \(4x - 2x = -2 + 12\)<br>
+                \(2x = 10\)<br>
+                \(x = 5\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(5)</span> \(0.6x + 4 = 0.1x + 11\) を解きなさい。</div>
+            <div class="answer-box">答え： \(x = 14\)</div>
+            <div class="explanation">
+                両辺を10倍して小数を消します。<br>
+                \(6x + 40 = x + 110\)<br>
+                \(5x = 70\)<br>
+                \(x = 14\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(6)</span> \(y = 3x - 2\) を \(x\) について解きなさい。</div>
+            <div class="answer-box">答え： \(x = \frac{y+2}{3}\)</div>
+            <div class="explanation">
+                \(3x\) を左辺に、他を右辺に移項（または単に入れ替え）します。<br>
+                \(3x = y + 2\)<br>
+                \(x = \frac{y+2}{3}\)
+            </div>
+        </div>
+    </div>
+
+    <div class="problem-set">
+        <h2>ステップ 8：素因数分解</h2>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(1)</span> \(24\)</div>
+            <div class="answer-box">答え： \(2^3 \times 3\)</div>
+            <div class="explanation">
+                \(24 = 2 \times 12 = 2 \times 2 \times 6 = 2 \times 2 \times 2 \times 3\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(2)</span> \(60\)</div>
+            <div class="answer-box">答え： \(2^2 \times 3 \times 5\)</div>
+            <div class="explanation">
+                \(60 = 2 \times 30 = 2 \times 2 \times 15 = 2 \times 2 \times 3 \times 5\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(3)</span> \(252\)</div>
+            <div class="answer-box">答え： \(2^2 \times 3^2 \times 7\)</div>
+            <div class="explanation">
+                \(252 = 2 \times 126 = 2 \times 2 \times 63 = 2^2 \times 7 \times 9 = 2^2 \times 7 \times 3^2\)
+            </div>
+        </div>
+    </div>
+
+    <div class="problem-set">
+        <h2>ステップ 9：素数</h2>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(1)</span> 10以下の素数の和を求めなさい。</div>
+            <div class="answer-box">答え： \(17\)</div>
+            <div class="explanation">
+                10以下の素数は \(2, 3, 5, 7\) です。<br>
+                和：\(2 + 3 + 5 + 7 = 17\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(2)</span> 次の数の中から素数であるものをすべて選びなさい。<br>11, 21, 31, 42, 47, 59, 63, 77, 84, 91</div>
+            <div class="answer-box">答え： 11, 31, 47, 59</div>
+            <div class="explanation">
+                ・素数：11, 31, 47, 59<br>
+                ・素数でないもの：<br>
+                21 (\(3 \times 7\)), 42 (偶数), 63 (\(7 \times 9\)), 77 (\(7 \times 11\)), 84 (偶数), 91 (\(7 \times 13\))
+            </div>
+        </div>
+    </div>
+
+    <div class="problem-set">
+        <h2>ステップ 10：数の大小（不等号）</h2>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(1)</span> \(6, \sqrt{41}\)</div>
+            <div class="answer-box">答え： \(6 < \sqrt{41}\)</div>
+            <div class="explanation">
+                2乗して比べます。<br>
+                \(6^2 = 36\), \((\sqrt{41})^2 = 41\)<br>
+                36 < 41 なので、\(6 < \sqrt{41}\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(2)</span> \(-3, -\sqrt{10}\)</div>
+            <div class="answer-box">答え： \(-3 > -\sqrt{10}\)</div>
+            <div class="explanation">
+                絶対値（2乗）で比べると、\(3^2 = 9\), \((\sqrt{10})^2 = 10\)。<br>
+                \(\sqrt{9} < \sqrt{10}\) ですが、マイナスの数なので大小関係が逆転します。<br>
+                より0に近い \(-3\) の方が大きくなります。
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(3)</span> \(\sqrt{0.4}, 0.4\)</div>
+            <div class="answer-box">答え： \(\sqrt{0.4} > 0.4\)</div>
+            <div class="explanation">
+                0.4をルートに入れます。\(0.4 = \sqrt{0.16}\)<br>
+                \(\sqrt{0.4}\) と \(\sqrt{0.16}\) を比較すると、中身が大きい方が大きいです。
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(4)</span> \(\sqrt{\frac{3}{5}}, \frac{3}{\sqrt{5}}\)</div>
+            <div class="answer-box">答え： \(\sqrt{\frac{3}{5}} < \frac{3}{\sqrt{5}}\)</div>
+            <div class="explanation">
+                2乗して比べます。<br>
+                左辺の2乗：\(\frac{3}{5} = 0.6\)<br>
+                右辺の2乗：\(\frac{9}{5} = 1.8\)<br>
+                \(0.6 < 1.8\) なので、右辺の方が大きいです。
+            </div>
+        </div>
+    </div>
+
+    <div class="problem-set">
+        <h2>ステップ 11：資料の活用（正負の数）</h2>
+        <p>表のデータ：A(-6), B(+18), C(+5), D(-11), E(-16)</p>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(1)</span> Cの得点はAの得点より何点高いですか。</div>
+            <div class="answer-box">答え： 11点</div>
+            <div class="explanation">
+                差を求めます。<br>
+                \((+5) - (-6) = 5 + 6 = 11\)
+            </div>
+        </div>
+
+        <div class="problem-item">
+            <div class="q-header"><span class="q-num">(2)</span> 5人の平均点が68点でした。このとき、基準にした得点を求めなさい。</div>
+            <div class="answer-box">答え： 70点</div>
+            <div class="explanation">
+                まず、「基準との違い」の平均を出します。<br>
+                合計：\(-6 + 18 + 5 - 11 - 16 = -10\)<br>
+                平均：\(-10 \div 5 = -2\)<br>
+                平均点が基準より2点低いということは、<br>
+                基準点 = 平均点 - (違いの平均) = \(68 - (-2) = 70\) 点
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
